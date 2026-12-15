@@ -1,3 +1,4 @@
-db36708e2ac6a7d0d03eb0be18efaaa5d7f6decaf8a022bf2a8ff8cfa07e0d99  GrandpasLedger-Windows-1.0.7-00afab9.tar.xz.001
-de1c69cebf9ec1d9e1e6e19b9a54a40030e6b30e3cab4005e6aa38a99b753067  GrandpasLedger-Windows-1.0.7-00afab9.tar.xz.002
-7d8cbd2b09e48c687cf3b49308010cd455adfeded7b57f6d806711f34b12d505  GrandpasLedger-Windows-1.0.7-00afab9.tar.xz
+4f3022dc636c194b2e7eef9ff3393a0c175670700507fe27fe39fead45585b36  GrandpasLedger-Windows-1.0.8-c06e133e.tar.xz.001
+5b0bae8e3de5981a9ced8a2e3997cc3a7dc23a550c7c9c3a889a190ae4f27ae9  GrandpasLedger-Windows-1.0.8-c06e133e.tar.xz.002
+f3e2e27f1af0587da62b998aa76ba243d0db71f95caa1348424d104ca167c43b  GrandpasLedger-Windows-1.0.8-c06e133e.tar.xz.003
+a71471f648ccca89fa63181e87d6084f4f35d88fb02d92d93942ccc19214f42f  GrandpasLedger-Windows-1.0.8-c06e133e.tar.xz
