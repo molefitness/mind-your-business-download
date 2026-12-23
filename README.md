@@ -1,6 +1,6 @@
-# Grandpa's Ledger 1.0.15
+# Grandpa's Ledger 1.0.16
 
-Windows 10 (ab 1803) oder Windows 11, 64 Bit. Quelle: `6ef763639c895ead606ad90fe16aba1ce591a9e4`, Electron 45.3.1.
+Windows 10 (ab 1803) oder Windows 11, 64 Bit. Quelle: `b31e282b5bc9ab5233d7a4340f416e0e5da284e6`, Electron 45.3.1.
 
 1. Das gesamte Download-ZIP in einen neuen Ordner entpacken.
 2. **START-WINDOWS.cmd** starten und alle Dateien zusammenlassen.
